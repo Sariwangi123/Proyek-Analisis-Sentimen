@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+seaborn
+nltk
+Sastrawi
+scikit-learn
+wordcloud
+google-play-scraper
+tqdm
+openpyxl
+jupyter
+ipykernel
+joblib
