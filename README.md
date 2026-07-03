@@ -12,8 +12,8 @@ Tujuan project ini adalah membangun model Machine Learning yang mampu melakukan 
 
 | No | Checklist | Status |
 |----|-----------|:------:|
-| 1 | Data merupakan hasil scraping secara mandiri | ☐ |
-| 2 | Melakukan tahapan ekstraksi fitur dan pelabelan data | ☐ |
+| 1 | Data merupakan hasil scraping secara mandiri | ✅ |
+| 2 | Melakukan tahapan ekstraksi fitur dan pelabelan data | ⏳ |
 | 3 | Menggunakan algoritma pelatihan Machine Learning | ☐ |
 | 4 | Akurasi testing set minimal mencapai **85%** | ☐ |
 
