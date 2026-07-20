@@ -16,6 +16,9 @@ __pycache__/
 .mypy_cache/
 .cache/
 
+# Model artifacts
+model/*.joblib
+
 # OS
 Thumbs.db
 Desktop.ini

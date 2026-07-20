@@ -12,3 +12,7 @@ openpyxl
 jupyter
 ipykernel
 joblib
+torch
+transformers
+datasets
+accelerate
