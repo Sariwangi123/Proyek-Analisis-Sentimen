@@ -1,5 +1,6 @@
 # Virtual Environment
 .venv/
+.venv-indobert-gpu/
 
 # Python Cache
 __pycache__/
@@ -18,6 +19,7 @@ __pycache__/
 
 # Model artifacts
 model/*.joblib
+model/indobert_sentiment_v4*/
 
 # OS
 Thumbs.db
